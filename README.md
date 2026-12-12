@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/Keshav-05-09/Leetcode/tree/master/0881-boats-to-save-people) |
 | [1748-sum-of-unique-elements](https://github.com/Keshav-05-09/Leetcode/tree/master/1748-sum-of-unique-elements) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Keshav-05-09/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2506-count-pairs-of-similar-strings](https://github.com/Keshav-05-09/Leetcode/tree/master/2506-count-pairs-of-similar-strings) |
 | [3731-find-missing-elements](https://github.com/Keshav-05-09/Leetcode/tree/master/3731-find-missing-elements) |
 ## Binary Search
 |  |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Keshav-05-09/Leetcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Keshav-05-09/Leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Keshav-05-09/Leetcode/tree/master/0344-reverse-string) |
+| [2506-count-pairs-of-similar-strings](https://github.com/Keshav-05-09/Leetcode/tree/master/2506-count-pairs-of-similar-strings) |
 ## Enumeration
 |  |
 | ------- |
@@ -101,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/Keshav-05-09/Leetcode/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/Keshav-05-09/Leetcode/tree/master/0268-missing-number) |
+| [2506-count-pairs-of-similar-strings](https://github.com/Keshav-05-09/Leetcode/tree/master/2506-count-pairs-of-similar-strings) |
 ## Hash Table
 |  |
 | ------- |
@@ -113,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Keshav-05-09/Leetcode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Keshav-05-09/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [1748-sum-of-unique-elements](https://github.com/Keshav-05-09/Leetcode/tree/master/1748-sum-of-unique-elements) |
+| [2506-count-pairs-of-similar-strings](https://github.com/Keshav-05-09/Leetcode/tree/master/2506-count-pairs-of-similar-strings) |
 | [3731-find-missing-elements](https://github.com/Keshav-05-09/Leetcode/tree/master/3731-find-missing-elements) |
 ## Sorting
 |  |
@@ -249,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Keshav-05-09/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [1748-sum-of-unique-elements](https://github.com/Keshav-05-09/Leetcode/tree/master/1748-sum-of-unique-elements) |
+| [2506-count-pairs-of-similar-strings](https://github.com/Keshav-05-09/Leetcode/tree/master/2506-count-pairs-of-similar-strings) |
 ## Divide and Conquer
 |  |
 | ------- |
