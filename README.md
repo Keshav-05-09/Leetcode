@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Keshav-05-09/Leetcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Keshav-05-09/Leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Keshav-05-09/Leetcode/tree/master/0344-reverse-string) |
+| [0649-dota2-senate](https://github.com/Keshav-05-09/Leetcode/tree/master/0649-dota2-senate) |
 | [2506-count-pairs-of-similar-strings](https://github.com/Keshav-05-09/Leetcode/tree/master/2506-count-pairs-of-similar-strings) |
 ## Enumeration
 |  |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Keshav-05-09/Leetcode/tree/master/0011-container-with-most-water) |
+| [0649-dota2-senate](https://github.com/Keshav-05-09/Leetcode/tree/master/0649-dota2-senate) |
 | [0881-boats-to-save-people](https://github.com/Keshav-05-09/Leetcode/tree/master/0881-boats-to-save-people) |
 ## Newton's Method
 |  |
@@ -230,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0649-dota2-senate](https://github.com/Keshav-05-09/Leetcode/tree/master/0649-dota2-senate) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Keshav-05-09/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Breadth-First Search
 |  |
