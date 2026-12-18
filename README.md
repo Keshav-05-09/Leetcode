@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Keshav-05-09/Leetcode/tree/master/0055-jump-game) |
 | [0118-pascals-triangle](https://github.com/Keshav-05-09/Leetcode/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Keshav-05-09/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/Keshav-05-09/Leetcode/tree/master/0509-fibonacci-number) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Keshav-05-09/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Keshav-05-09/Leetcode/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/Keshav-05-09/Leetcode/tree/master/0048-rotate-image) |
+| [0055-jump-game](https://github.com/Keshav-05-09/Leetcode/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/Keshav-05-09/Leetcode/tree/master/0066-plus-one) |
 | [0118-pascals-triangle](https://github.com/Keshav-05-09/Leetcode/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Keshav-05-09/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -140,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Keshav-05-09/Leetcode/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/Keshav-05-09/Leetcode/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/Keshav-05-09/Leetcode/tree/master/0455-assign-cookies) |
 | [0649-dota2-senate](https://github.com/Keshav-05-09/Leetcode/tree/master/0649-dota2-senate) |
 | [0860-lemonade-change](https://github.com/Keshav-05-09/Leetcode/tree/master/0860-lemonade-change) |
