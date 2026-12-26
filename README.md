@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/Keshav-05-09/Leetcode/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Keshav-05-09/Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Keshav-05-09/Leetcode/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/Keshav-05-09/Leetcode/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/Keshav-05-09/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0455-assign-cookies](https://github.com/Keshav-05-09/Leetcode/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/Keshav-05-09/Leetcode/tree/master/0485-max-consecutive-ones) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/Keshav-05-09/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Keshav-05-09/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Keshav-05-09/Leetcode/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/Keshav-05-09/Leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Keshav-05-09/Leetcode/tree/master/0344-reverse-string) |
 | [0455-assign-cookies](https://github.com/Keshav-05-09/Leetcode/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/Keshav-05-09/Leetcode/tree/master/0876-middle-of-the-linked-list) |
