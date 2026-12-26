@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Keshav-05-09/Leetcode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/Keshav-05-09/Leetcode/tree/master/0011-container-with-most-water) |
+| [0027-remove-element](https://github.com/Keshav-05-09/Leetcode/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Keshav-05-09/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Keshav-05-09/Leetcode/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/Keshav-05-09/Leetcode/tree/master/0048-rotate-image) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/Keshav-05-09/Leetcode/tree/master/0011-container-with-most-water) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Keshav-05-09/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0027-remove-element](https://github.com/Keshav-05-09/Leetcode/tree/master/0027-remove-element) |
 | [0125-valid-palindrome](https://github.com/Keshav-05-09/Leetcode/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Keshav-05-09/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Keshav-05-09/Leetcode/tree/master/0142-linked-list-cycle-ii) |
