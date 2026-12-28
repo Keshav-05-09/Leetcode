@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/Keshav-05-09/Leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Keshav-05-09/Leetcode/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/Keshav-05-09/Leetcode/tree/master/0509-fibonacci-number) |
+| [0779-k-th-symbol-in-grammar](https://github.com/Keshav-05-09/Leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Keshav-05-09/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Keshav-05-09/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Dynamic Programming
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/Keshav-05-09/Leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Keshav-05-09/Leetcode/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/Keshav-05-09/Leetcode/tree/master/0509-fibonacci-number) |
+| [0779-k-th-symbol-in-grammar](https://github.com/Keshav-05-09/Leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Keshav-05-09/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2487-remove-nodes-from-linked-list](https://github.com/Keshav-05-09/Leetcode/tree/master/2487-remove-nodes-from-linked-list) |
 ## Memoization
@@ -135,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Keshav-05-09/Leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Keshav-05-09/Leetcode/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/Keshav-05-09/Leetcode/tree/master/0342-power-of-four) |
+| [0779-k-th-symbol-in-grammar](https://github.com/Keshav-05-09/Leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 | [2506-count-pairs-of-similar-strings](https://github.com/Keshav-05-09/Leetcode/tree/master/2506-count-pairs-of-similar-strings) |
 ## Hash Table
 |  |
