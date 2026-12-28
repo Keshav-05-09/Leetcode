@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/Keshav-05-09/Leetcode/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/Keshav-05-09/Leetcode/tree/master/0509-fibonacci-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Keshav-05-09/Leetcode/tree/master/0779-k-th-symbol-in-grammar) |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/Keshav-05-09/Leetcode/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Keshav-05-09/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2487-remove-nodes-from-linked-list](https://github.com/Keshav-05-09/Leetcode/tree/master/2487-remove-nodes-from-linked-list) |
 ## Memoization
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Keshav-05-09/Leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Keshav-05-09/Leetcode/tree/master/0344-reverse-string) |
 | [0649-dota2-senate](https://github.com/Keshav-05-09/Leetcode/tree/master/0649-dota2-senate) |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/Keshav-05-09/Leetcode/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [2506-count-pairs-of-similar-strings](https://github.com/Keshav-05-09/Leetcode/tree/master/2506-count-pairs-of-similar-strings) |
 ## Enumeration
 |  |
@@ -227,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/Keshav-05-09/Leetcode/tree/master/0682-baseball-game) |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/Keshav-05-09/Leetcode/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Keshav-05-09/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Bracket Sequences
 |  |
