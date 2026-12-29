@@ -73,10 +73,11 @@ public:
         for (int x : nums) {
             if (x == 1) {
                 count++;
-                maxCount = max(maxCount, count);
+                
             } else {    // x==0
                 count = 0;
             }
+            maxCount = max(maxCount, count);
         }
         return maxCount;
     }
