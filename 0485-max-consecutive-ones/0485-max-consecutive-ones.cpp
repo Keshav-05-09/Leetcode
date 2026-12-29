@@ -1,19 +1,62 @@
+// // BRUTE FORCE APPROACH # TLE
+// class Solution {
+// public:
+//     int findMaxConsecutiveOnes(vector<int>& nums) {
+//         int maxCount = 0;
+//         for (int i = 0; i < nums.size(); i++) {
+//             int count = 0;
+//             for (int j = i; j < nums.size(); j++) {
+//                 if (nums[j] == 1) {
+//                     count++;
+//                 } 
+//                 else {
+//                     break;
+//                 }
+//             }
+//             maxCount = max(maxCount, count);
+//         }
+//         return maxCount;
+//     }
+// };
+
+
 class Solution {
 public:
     int findMaxConsecutiveOnes(vector<int>& nums) {
-        int a =0;
-        int maxi = 0;
-        int n = nums.size();
-        for(int i=0;i<n;i++){
-            if(nums[i] == 1){
-                maxi++;
+        int maxCount = 0;
+        for (int i = 0; i < nums.size(); i++) {
+            int count = 0;
+            for (int j = i; j < nums.size(); j++) {
+                if (nums[j] == 1) {
+                    count++;
+                } 
+                else {
+                    break;
+                }
             }
-            else{
-                a = max(maxi,a);
-                maxi=0;
-            }
-            a = max(maxi,a);
+            maxCount = max(maxCount, count);
+            if (maxCount >= nums.size() - i) return maxCount;
         }
-        return a;
+        return maxCount;
     }
 };
+
+// class Solution {
+// public:
+//     int findMaxConsecutiveOnes(vector<int>& nums) {
+//         int a =0;
+//         int maxi = 0;
+//         int n = nums.size();
+//         for(int i=0;i<n;i++){
+//             if(nums[i] == 1){
+//                 maxi++;
+//             }
+//             else{
+//                 a = max(maxi,a);
+//                 maxi=0;
+//             }
+//             a = max(maxi,a);
+//         }
+//         return a;
+//     }
+// };
