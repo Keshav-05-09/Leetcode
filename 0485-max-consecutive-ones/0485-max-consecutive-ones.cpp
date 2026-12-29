@@ -20,6 +20,8 @@
 // };
 
 
+
+// IMPROVED BRUTE FORCE APPROACH #N TLE
 class Solution {
 public:
     int findMaxConsecutiveOnes(vector<int>& nums) {
@@ -35,7 +37,7 @@ public:
                 }
             }
             maxCount = max(maxCount, count);
-            if (maxCount >= nums.size() - i) return maxCount;
+            if (maxCount >= nums.size() - i ||maxCount >=nums.size()/2) return maxCount;
         }
         return maxCount;
     }
